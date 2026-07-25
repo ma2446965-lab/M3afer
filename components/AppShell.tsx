@@ -32,8 +32,13 @@ export default function AppShell({ children }: { children: React.ReactNode }) {
             <div className="w-8 h-8 rounded-xl bg-brand-gradient text-white flex items-center justify-center font-black text-sm shadow-md shadow-brand-700/25 group-hover:scale-105 transition-transform">
               م
             </div>
-            <span className="font-black text-base bg-brand-gradient bg-clip-text text-transparent">
-              مِعافر
+            <span className="flex flex-col leading-tight">
+              <span className="text-[9px] font-semibold text-slate-400 dark:text-slate-500">
+                منصة الثانوية العامة الذكية
+              </span>
+              <span className="font-black text-base bg-brand-gradient bg-clip-text text-transparent">
+                مِعافر
+              </span>
             </span>
           </Link>
           <HamburgerMenu />

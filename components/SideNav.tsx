@@ -103,10 +103,12 @@ export default function SideNav() {
           م
         </div>
         <div>
+          <p className="text-[10px] font-semibold text-slate-400 dark:text-slate-500 mb-0.5">
+            منصة الثانوية العامة الذكية
+          </p>
           <p className="font-black text-lg leading-none bg-brand-gradient bg-clip-text text-transparent">
             مِعافر
           </p>
-          <p className="text-[11px] text-slate-400 mt-1">Meafer.ai • المنصة الذكية</p>
         </div>
       </Link>
 
